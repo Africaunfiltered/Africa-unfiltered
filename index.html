@@ -22,6 +22,30 @@
   <link rel="stylesheet" href="styles.css">
   <script data-goatcounter="https://africaunfiltered.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
+  <style>
+    .story-archive{margin-top:78px;padding-top:52px;border-top:1px solid #d5d2c8}
+    .archive-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:28px}
+    .archive-heading h2{font:700 clamp(34px,4vw,46px)/1.1 'Playfair Display',serif;letter-spacing:-.035em;margin:0 0 10px;color:#14231e}
+    .archive-heading h2 em{color:#bd7844}
+    .archive-heading p:not(.section-kicker){color:#667169;font-size:13px;margin:0}
+    .archive-count{font-size:9px;letter-spacing:.15em;color:#788179;white-space:nowrap;padding-bottom:8px}
+    .story-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+    .story-card{display:flex;flex-direction:column;min-width:0;background:#faf9f5;color:#14231e;text-decoration:none;border:1px solid #dedbd1;transition:transform .2s ease,box-shadow .2s ease}
+    .story-card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(16,27,24,.10)}
+    .story-card>img,.story-placeholder{width:100%;height:155px;object-fit:cover;display:block;background:#18352c}
+    .story-card-body{padding:17px;display:flex;flex-direction:column;flex:1}
+    .story-category{font-size:8px;letter-spacing:.12em;font-weight:700;color:#9b6a36}
+    .story-card h3{font:700 21px/1.15 'Playfair Display',serif;margin:10px 0}
+    .story-card p{font-size:11px;line-height:1.7;color:#667169;margin:0 0 18px}
+    .story-read{font-size:9px;letter-spacing:.1em;font-weight:700;margin-top:auto;color:#18352c}
+    .story-placeholder{display:flex;flex-direction:column;justify-content:space-between;padding:19px;color:#d4df8b;font:700 10px/1.3 'DM Sans',sans-serif;letter-spacing:.15em;background:radial-gradient(circle at 80% 20%,#35594a,#101b18 70%)}
+    .story-placeholder b{font:700 23px/1.08 'Playfair Display',serif;letter-spacing:-.02em;color:#f1eee5}
+    .story-placeholder-ochre{background:radial-gradient(circle at 80% 20%,#d09a64,#7b482b 70%);color:#fff0d8}
+    .story-placeholder-ochre b{color:#fffaf0}
+    @media(max-width:900px){.story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:520px){.story-grid{grid-template-columns:1fr 1fr;gap:10px}.story-card>img,.story-placeholder{height:118px}.story-card-body{padding:12px}.story-card h3{font-size:17px}.story-card p{font-size:10px}.story-placeholder b{font-size:18px}.archive-heading{align-items:flex-start;flex-direction:column;gap:8px}}
+    @media(prefers-reduced-motion:reduce){.story-card{transition:none}}
+  </style>
 </head>
 <body>
   <div class="topline"><div class="container topline-inner"><span>INDEPENDENT AFRICAN PERSPECTIVES</span><span>POWER · PEOPLE · ACCOUNTABILITY</span></div></div>
@@ -61,6 +85,27 @@
           <article class="feature-card feature-dark" id="politics"><div class="card-meta"><span>01 / HUMAN RIGHTS WATCH</span><span>UGANDA · DETENTION</span></div><img src="https://sportal365images.com/process/smp-images-production/pulse.ug/14112026/662230a4-5168-4d13-b123-92dfd9cffa9a.jpg?operations=fit%28770%3A%29" alt="David Musiri" style="display:block;width:100%;height:190px;object-fit:cover;object-position:center 24%;margin:18px 0 22px;border-radius:3px"><h3>Where Is David Musiri?</h3><p>Police acknowledged his arrest. New claims point to Mbuya, but his reported detention location remains unverified.</p><a href="articles/david-musiri-detention-mbuya-reports.html">Read the report <span>→</span></a></article>
           <article class="feature-card feature-ochre" id="governance"><div class="card-meta"><span>02 / PREVIOUS EDITORIAL</span><span>UGANDA · HUMAN RIGHTS</span></div><div class="card-symbol">◎</div><h3>The Basement<br>Republic.</h3><p>From Uganda’s history of secret detention to today’s regional accountability questions.</p><a href="articles/the-basement-republic.html">Read the editorial <span>→</span></a></article>
           <article class="feature-card feature-cream" id="opinion"><div class="card-meta"><span>03 / OPINION</span><span>IDEAS & DEBATE</span></div><div class="card-symbol">✳</div><h3>Make room for<br>another perspective.</h3><p>Arguments, reflections and civic conversations that challenge easy answers and invite debate.</p><a href="mailto:editor@africaunfiltered.org?subject=Opinion%20desk">Explore opinion <span>→</span></a></article>
+        </div>
+        <div class="story-archive" id="all-stories">
+          <div class="archive-heading"><div><p class="section-kicker">THE NEWSROOM</p><h2>Latest <em>stories.</em></h2><p>Reporting and analysis on politics, governance, accountability and human rights.</p></div><span class="archive-count">04 STORIES</span></div>
+          <div class="story-grid">
+            <a class="story-card" href="articles/david-musiri-detention-mbuya-reports.html">
+              <img src="https://sportal365images.com/process/smp-images-production/pulse.ug/14112026/662230a4-5168-4d13-b123-92dfd9cffa9a.jpg?operations=fit%28770%3A%29" alt="David Musiri" loading="lazy">
+              <div class="story-card-body"><span class="story-category">HUMAN RIGHTS · 2 DEC 2026</span><h3>Where Is David Musiri?</h3><p>Police acknowledged his arrest. Reports alleging detention at Mbuya remain unverified.</p><span class="story-read">READ STORY ↗</span></div>
+            </a>
+            <a class="story-card" href="articles/jose-chameleone-reports-unconfirmed.html">
+              <img src="https://ubc.go.ug/wp-content/uploads/2026/11/b89089d0-a27d-4d25-9360-9a77c8034f1a-1024x682.jpeg" alt="Jose Chameleone at Parliament" loading="lazy">
+              <div class="story-card-body"><span class="story-category">CULTURE · DEVELOPING</span><h3>Reports Emerge Concerning Jose Chameleone</h3><p>A developing report on claims concerning the Ugandan music star.</p><span class="story-read">READ STORY ↗</span></div>
+            </a>
+            <a class="story-card story-card-noimage" href="articles/muhoozi-abductions-business-of-fear.html">
+              <div class="story-placeholder"><span>AFRICA<br>UNFILTERED</span><b>POWER<br>& ACCOUNTABILITY</b></div>
+              <div class="story-card-body"><span class="story-category">POLITICS · 1 DEC 2026</span><h3>Muhoozi, the Abductions and the Business of Fear</h3><p>Questions about disappearances, ransom kidnappings and public accountability.</p><span class="story-read">READ STORY ↗</span></div>
+            </a>
+            <a class="story-card story-card-noimage" href="articles/the-basement-republic.html">
+              <div class="story-placeholder story-placeholder-ochre"><span>HUMAN RIGHTS<br>WATCH</span><b>THE BASEMENT<br>REPUBLIC</b></div>
+              <div class="story-card-body"><span class="story-category">HUMAN RIGHTS · 29 NOV 2026</span><h3>The Basement Republic</h3><p>Uganda’s history of secret detention and contemporary regional accountability questions.</p><span class="story-read">READ STORY ↗</span></div>
+            </a>
+          </div>
         </div>
       </div>
     </section>
