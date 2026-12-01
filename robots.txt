@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://africaunfiltered.github.io/Africa-unfiltered/sitemap.xml
